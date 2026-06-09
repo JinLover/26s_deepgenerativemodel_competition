@@ -1,0 +1,23 @@
+[project]
+name = "face-challenge"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.13.0",
+    "click>=8.3.3",
+    "diffusers>=0.37.1",
+    "imageio>=2.37.3",
+    "ninja>=1.13.0",
+    "numpy>=2.4.4",
+    "nvidia-cuda-nvcc>=13.2.78",
+    "opencv-python-headless>=4.13.0.92",
+    "pillow>=12.2.0",
+    "psutil>=7.2.2",
+    "requests>=2.34.0",
+    "safetensors>=0.7.0",
+    "scipy>=1.17.1",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+    "tqdm>=4.67.3",
+    "transformers>=5.8.1",
+]
