@@ -70,11 +70,7 @@ STYLEGAN_FORCE_REF_OPS=1 CUDA_VISIBLE_DEVICES=4 \
   --batch 16
 ```
 
-Expected final ZIP SHA256:
-
-```text
-cd5a1e54c124e9ae712106b36e21174c5e40a9933fc41a5f0b802a970cc09549
-```
+The original submitted ZIP is kept as the reference artifact. Bitwise image output is expected only under the original Linux/CUDA inference environment; other CPU/GPU or PyTorch versions may produce small pixel-level differences.
 
 ## Generation details
 

@@ -2,7 +2,7 @@
 
 **Status:** CURRENT BEST CONFIRMED BY LEADERBOARD  
 **Recorded:** 2026-05-23T12:35:34+09:00  
-**Source:** 1,000-image subset selected from 10k single-GPU pool generated from ft500 checkpoint.
+**Source:** 1,000-image subset selected from a 10k single-GPU pool generated from the ft500 checkpoint in the original Linux/CUDA environment.
 
 ## Leaderboard score
 
@@ -30,7 +30,6 @@ Interpretation: FID and especially TOPPR improved; IS and KID worsened slightly.
 
 - ZIP: `submissions/candidate_stylegan2_fullframe256_ft500_10k_gpu4_rng20260523_1000/submission.zip`
 - ZIP size: `75566276` bytes / `72.07` MiB
-- ZIP SHA256: `cd5a1e54c124e9ae712106b36e21174c5e40a9933fc41a5f0b802a970cc09549`
 - Images: `1000` PNG, `256x256`, root-only `img_0000.png` ... `img_0999.png`
 - Validation: `submissions/candidate_stylegan2_fullframe256_ft500_10k_gpu4_rng20260523_1000/validation.json`
 - Selection mapping: `submissions/candidate_stylegan2_fullframe256_ft500_10k_gpu4_rng20260523_1000/selection.json`
@@ -53,5 +52,4 @@ Interpretation: FID and especially TOPPR improved; IS and KID worsened slightly.
 
 - Directory: `final_submission_package/`
 - Archive: `final_submission_package_stylegan2_ft500_rng20260523.tar.gz`
-- Archive SHA256: `8ec3bdc3c36b7ca3de25a737eb7c119fe8b040b133865015e48d834a1fd5a6c3`
 - Repro README: `final_submission_package/README_FINAL_REPRO.md`
